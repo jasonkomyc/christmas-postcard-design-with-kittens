@@ -1,0 +1,17 @@
+# files the build writes
+source/*/card_*.html
+source/*/print_raw.pdf
+source/*/v_*.png
+source/new-year-2027/scenes/*_f.png
+__pycache__/
+*.pyc
+node_modules/
+
+# the original team photos are not published here
+source/new-year-2027/photos
+
+# never commit secrets
+.env
+.env.*
+*.key
+*.pem
